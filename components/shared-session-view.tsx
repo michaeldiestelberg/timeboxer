@@ -383,7 +383,7 @@ export function SharedSessionView({ sessionId }: { sessionId: string }) {
           <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
             <div className="space-y-2">
               <div className="flex flex-wrap items-center gap-2">
-                <CardTitle className="text-3xl">Timeboxer</CardTitle>
+                <CardTitle className="text-3xl leading-none">Timeboxer</CardTitle>
                 <Badge variant={badgeVariantForPhase(effectiveSession.phase)}>{phaseLabel(effectiveSession.phase)}</Badge>
                 <Badge variant="outline">Session {session.id}</Badge>
               </div>

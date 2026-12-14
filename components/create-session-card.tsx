@@ -45,7 +45,7 @@ export function CreateSessionCard() {
       <div className="grid w-full gap-6 lg:grid-cols-[1.2fr_0.8fr]">
         <Card className="border-slate-200 shadow-lg">
           <CardHeader className="space-y-3">
-            <CardTitle className="text-4xl font-semibold tracking-tight text-slate-950">Timeboxer</CardTitle>
+            <CardTitle className="text-4xl font-semibold leading-none tracking-tight text-slate-950">Timeboxer</CardTitle>
             <CardDescription className="max-w-2xl text-base leading-7 text-slate-600">
               Create a shared meeting timer, send one link to the room, and let everyone follow the same
               roster, countdown, and session controls from their own browser.
@@ -88,7 +88,7 @@ export function CreateSessionCard() {
 
         <Card className="border-slate-200 bg-slate-950 text-slate-50 shadow-lg">
           <CardHeader>
-            <CardTitle className="text-xl">How it works</CardTitle>
+            <CardTitle className="text-xl leading-none">How it works</CardTitle>
             <CardDescription className="text-slate-300">
               The new flow keeps setup and the live meeting in sync for everyone.
             </CardDescription>
